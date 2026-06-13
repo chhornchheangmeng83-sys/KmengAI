@@ -1,0 +1,11 @@
+# SpearCraftBlock Configuration
+
+# Message sent to the player when they try to craft a spear.
+deny-message: "&cYou cannot craft a spear!"
+
+# Whether to block crafting by item display name (case-insensitive, checks if name contains "spear").
+block-by-name: true
+
+# Custom item material names to block (vanilla or plugin-registered material names).
+# Example: ["TRIDENT"] to also block trident crafting.
+blocked-materials: []

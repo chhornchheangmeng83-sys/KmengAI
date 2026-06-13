@@ -1,0 +1,20 @@
+name: SpearCraftBlock
+version: '${project.version}'
+main: com.kmengai.spearcraftblock.SpearCraftBlockPlugin
+api-version: '1.20'
+authors: [KmengAI]
+description: Prevents players from crafting spear items.
+
+commands:
+  spearcraftblock:
+    description: Reload SpearCraftBlock configuration.
+    usage: /spearcraftblock reload
+    permission: spearcraftblock.admin
+
+permissions:
+  spearcraftblock.admin:
+    description: Allows reloading the SpearCraftBlock config.
+    default: op
+  spearcraftblock.bypass:
+    description: Allows the player to craft spears despite the block.
+    default: false
